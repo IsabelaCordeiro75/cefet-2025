@@ -1,0 +1,72 @@
+<html>
+    <head> <title> Formulários </title></head>
+
+    <body>
+        <form name="frmRevisão">
+            ,<h1> Formulário </h1>
+            <fieldset>
+                <br>
+                <legend> Dados Pessoais</legend>
+            <label id="lblnome" for="TXTnome"> Nome: </label>
+            <input type="text" name="TXTnome" size="150" maxlength="140"> <br> <br>
+
+            <label id="lblendreco" for="TXTendereco"> Endereço: </label>
+            <input type="text" name="TXTendereco" size="210" maxlength="200"> <br> <br>
+
+            <label id="lblidade" for="TXTidade"> Idade: </label>
+            <input type="number" name="TXTidade" min="0" max="120" step="5"> <br> <br>
+        </fieldset>
+        <br> <br>
+        <fieldset>
+            <legend> Outros Dados </legend>
+            <label id="lblobs" for="txtobs"> Observações:  </label>
+            <textarea name="txtobs" rows="5" cols="150"> Digite os Dados </textarea>> <br>
+        </fieldset>
+        <br> <br>
+        <fieldset>
+            <legend>Campo com restrições</legend>
+            <label id="Lbl Estado" for="CbEstado"> Estado: </label>
+            <select name="CbEstado">
+                <option value="MG"> Minas Gerais </option>
+                <option value="RJ"> Rio de Janeiro </option>
+                <option value="SP"> São Paulo </option>
+                <option value="SC"> Santa Catarina </option>
+                <option value="MT"> Mata Grosso </option>
+            </select>
+            
+            <label id="LblCidade" for="CbCidade"> Cidade: </label>   
+               <select name="CbCidade" multiple>
+                <option value="Div"> Divinópolis </option>
+                <option value="Caj"> Cajuru </option>
+                <option value="Bh"> Belo Horizonte </option>
+                <option value="Varg"> Varginha </option>
+                <option value="Perd"> Perdigão </option>
+               </select>
+        </fieldset>
+        <br> <br>
+        <fieldset>
+            <legend> Campo com restrições </legend> <br>
+            <label id="LblSexo" for="RadSexo"> Sexo: </label>
+            <input type="radio" name="RadSexo" value="M"> Masculino
+            <input type="radio" name="RadSexo" value="F"> Feminino
+            <input type="radio" name="RadSexo" value="O"> Outro <br>
+
+            <label id="LblOpcoes" for="ChkOpicoes"> Opções </label>
+            <input type="checkbox" name="ChkOpicoes1" value="TV"> Televisão
+            <input type="checkbox" name="ChkOpicoes2" value="COMP"> Computador
+            <input type="checkbox" name="ChkOpicoes3" value="CEL"> Celular
+        </fieldset>
+
+        <br> <br>
+
+        <fieldset>
+            <legend> Campos Avançados </legend>
+            <label id="LblDataHora" for="DtNasc"> Data e Hora: </label>
+            <input type="date" name="DtNase" min="2000-01-01" max="2025-04-11">
+            <input type="time" name="TmNasc">
+            <input type="datetime-local" name="DtExato"> <br>
+            <label id="LblCor" for="SlCor"> Cor: </label>
+            <input type="color" name="SlCor">
+        </fieldset>
+    </body>
+</html>

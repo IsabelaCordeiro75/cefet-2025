@@ -1,0 +1,9 @@
+-->Nome: Ana
+-->Média: 7.5
+
+-->Nome: Carlos
+-->Média: 8.633333
+
+-->Nome: Beatriz
+-->Média: 7.5
+
